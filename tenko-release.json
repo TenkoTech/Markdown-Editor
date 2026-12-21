@@ -1,0 +1,84 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.viewer.markdown",
+  "tag": "v0.4.3",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8583,
+      "sha256": "5af2cc52847a5c0d6c8d781687b4455f24b9274acd485d467429059df7104bfe"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 211,
+      "sha256": "8337b62b5cb6b842277d89faa334be1fb63d6ba1ebe38f38855000035192beff"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2236,
+      "sha256": "7b553586ef0e240c47809a3934b8eff3da3b1e6c23c85540638ef418b737ef71"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 2267,
+      "sha256": "16c52121c8e6009c1abf706f69adf803b75e8ababd9bb122a95c7475e8b62a88"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 145,
+      "sha256": "48a3c133d6f87f4b8ebf72f1b6cd5850cbe18fb182fc849c2729cc1458923a7f"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 13061,
+      "sha256": "82cb771a931c62d5d5c75cb47570a68a9ba5639978a168821cc514080d8541e7"
+    },
+    {
+      "path": "sdk/src/ui.rs",
+      "bytes": 20664,
+      "sha256": "afe38733bcf0e2f0809557da20b96234859c9acae69c82656a87fa0e37f9a3a4"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 7288,
+      "sha256": "8f5f9e216016662459807d2f143a00d1c59fdccc2807113a7668efcae8fc38ba"
+    },
+    {
+      "path": "viewer.json",
+      "bytes": 954,
+      "sha256": "3ca95b0a52db9e699d7f78eee2659f330032d0672e721b2fa1424720be184d32"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "7f7fc266418c8dc89cd6fb42a3b616202bced399303fec477a5c3e90f7f3c1a0.json",
+      "bytes": 57676,
+      "sha256": "7f7fc266418c8dc89cd6fb42a3b616202bced399303fec477a5c3e90f7f3c1a0"
+    },
+    {
+      "path": "tenko.viewer.markdown-0.4.3.tar.gz",
+      "bytes": 115231,
+      "sha256": "95c5f576b292666bf4975f4973dba10f24d400868234c0e0471170fc072c9a0f"
+    }
+  ]
+}
