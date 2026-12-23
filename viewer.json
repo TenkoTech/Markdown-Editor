@@ -1,4 +1,6 @@
 {
+  "activation": {"fileExtensions": [".md", ".markdown"]},
+  "services": {"required": ["settings", "document"], "optional": ["undo", "history", "index"]},
   "settings": {
     "fields": [
       {

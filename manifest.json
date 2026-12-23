@@ -1,11 +1,28 @@
 {
   "id": "tenko.viewer.markdown",
   "name": "Markdown Viewer",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "description": "Read Markdown by section, navigate the outline and search the original source.",
   "runtime": "wasm",
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
+  "activation": {
+    "fileExtensions": [
+      ".md",
+      ".markdown"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "document"
+    ],
+    "optional": [
+      "undo",
+      "history",
+      "index"
+    ]
+  },
   "capabilities": {
     "publicServices": [
       "folders.read"

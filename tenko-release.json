@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "tenko.viewer.markdown",
-  "tag": "v0.4.3",
+  "tag": "v0.4.4",
   "files": [
     {
       "path": ".gitattributes",
@@ -26,12 +26,12 @@
     {
       "path": "README.md",
       "bytes": 2236,
-      "sha256": "7b553586ef0e240c47809a3934b8eff3da3b1e6c23c85540638ef418b737ef71"
+      "sha256": "aa529545ee1f4698d50a410cd830daf35928f940baf89728fba176a619b308fd"
     },
     {
       "path": "manifest.json",
-      "bytes": 2267,
-      "sha256": "16c52121c8e6009c1abf706f69adf803b75e8ababd9bb122a95c7475e8b62a88"
+      "bytes": 2501,
+      "sha256": "7bd09a41cb6f6dcaa362f112881b9c067a86f1bda6ee82f04d797008f528a47a"
     },
     {
       "path": "sdk/Cargo.toml",
@@ -55,8 +55,8 @@
     },
     {
       "path": "viewer.json",
-      "bytes": 954,
-      "sha256": "3ca95b0a52db9e699d7f78eee2659f330032d0672e721b2fa1424720be184d32"
+      "bytes": 1108,
+      "sha256": "9d62b0b0a2945e049d5f1f401a46018acf05db8f7329e6b59d8ec615cf7470d7"
     },
     {
       "path": "wit/public-services-v1.wit",
@@ -71,14 +71,14 @@
   ],
   "assets": [
     {
-      "path": "7f7fc266418c8dc89cd6fb42a3b616202bced399303fec477a5c3e90f7f3c1a0.json",
-      "bytes": 57676,
-      "sha256": "7f7fc266418c8dc89cd6fb42a3b616202bced399303fec477a5c3e90f7f3c1a0"
+      "path": "b1787748eddcf4c2ca7081d5b2c9a0f9df0c66649b45c8845b30efae6255b311.json",
+      "bytes": 58131,
+      "sha256": "b1787748eddcf4c2ca7081d5b2c9a0f9df0c66649b45c8845b30efae6255b311"
     },
     {
-      "path": "tenko.viewer.markdown-0.4.3.tar.gz",
-      "bytes": 115231,
-      "sha256": "95c5f576b292666bf4975f4973dba10f24d400868234c0e0471170fc072c9a0f"
+      "path": "tenko.viewer.markdown-0.4.4.tar.gz",
+      "bytes": 115387,
+      "sha256": "fc9b82c9fd0b0858a09be3076a1662e181f4ca45a43ae0b1805e9f53ce4f0076"
     }
   ]
 }
